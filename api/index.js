@@ -17,11 +17,18 @@ module.exports = async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   try {
     const expressApp = await getApp();
+    const url = new URL(req.url, "http://vercel.internal");
+    const capturedPath = req.query?.__rbacPath ?? url.searchParams.get("__rbacPath");
     // Dynamic route params của Vercel không phải query của API nghiệp vụ.
     // Express tự đọc lại query từ URL gốc (page, limit, q...), không nhận param path.
     if (Object.hasOwn(req, "query")) delete req.query;
-    const url = new URL(req.url, "http://vercel.internal");
-    if (url.pathname === "/api/health") req.url = `/health${url.search}`;
+    // Vercel rewrites mọi API vào một function; tham số nội bộ không đi vào query nghiệp vụ.
+    if (capturedPath !== null && capturedPath !== undefined) {
+      const route = Array.isArray(capturedPath) ? capturedPath.join("/") : String(capturedPath);
+      url.searchParams.delete("__rbacPath");
+      const pathname = route === "__health" ? "/health" : `/api/v1/${route}`;
+      req.url = pathname + (url.searchParams.size ? `?${url.searchParams}` : "");
+    }
     await new Promise((resolve) => {
       res.once("finish", resolve);
       res.once("close", resolve);

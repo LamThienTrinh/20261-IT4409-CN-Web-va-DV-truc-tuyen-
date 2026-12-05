@@ -11,6 +11,7 @@
     }
   },
   "rewrites": [
-    { "source": "/health", "destination": "/api/health" }
+    { "source": "/health", "destination": "/api/index?__rbacPath=__health" },
+    { "source": "/api/v1/:path*", "destination": "/api/index?__rbacPath=:path*" }
   ]
 }

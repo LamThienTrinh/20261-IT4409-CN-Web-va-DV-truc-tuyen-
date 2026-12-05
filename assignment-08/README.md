@@ -25,7 +25,7 @@ Thư mục `tests/` chứa Node runner và Postman collection. Xem `tests/README
 
 ## Triển khai
 
-Dự án dùng Vercel hiện có của website môn học. `vercel.json` giữ đầu ra tĩnh `public/`; `api/[...path].js` chạy Express tại `/api/v1/*` và kết nối MongoDB Atlas. Khai báo `MONGODB_URI`, `JWT_SECRET`, `ACCESS_TOKEN_TTL`, `CORS_ORIGINS`, `SERVE_PUBLIC=false` trong Environment Variables của project Vercel. Push lên `main` kích hoạt deploy tự động. Không cần tạo tài khoản hosting khác.
+Dự án dùng Vercel hiện có của website môn học. `vercel.json` giữ đầu ra tĩnh `public/`, rewrite `/api/v1/*` vào `api/index.js` để chạy Express và kết nối MongoDB Atlas. Khai báo `MONGODB_URI`, `JWT_SECRET`, `ACCESS_TOKEN_TTL`, `CORS_ORIGINS`, `SERVE_PUBLIC=false` trong Environment Variables của project Vercel. Push lên `main` kích hoạt deploy tự động. Không cần tạo tài khoản hosting khác.
 
 API gốc: `/api/v1`. Chỉ đổi `RBAC_CONFIG.apiBaseUrl` để frontend dùng backend khác đúng đặc tả. Thông tin kết nối database chỉ nằm ở backend.
 

@@ -50,6 +50,6 @@ Email và mã vai trò có unique index. Email đã xóa mềm vẫn được gi
 
 ## Triển khai
 
-Vercel dùng adapter `api/[...path].js` ở gốc repo, không gọi `app.listen`. Đặt `MONGODB_URI`, `JWT_SECRET`, `CORS_ORIGINS`, `ACCESS_TOKEN_TTL`, `SERVE_PUBLIC=false` trên Vercel. Kết nối MongoDB được giữ trong pool nhỏ và dùng chung promise giữa các request. Atlas đã seed nên không cần gửi mật khẩu seed lên host. Khi chạy local/hosting Node thông thường, `npm start` vẫn dùng `PORT` và lắng nghe `0.0.0.0`. Không đưa `.env`, URI có mật khẩu hoặc `node_modules` vào repository/gói nộp.
+Vercel dùng adapter `api/index.js` ở gốc repo cùng rewrite `/api/v1/*`, không gọi `app.listen`. Đặt `MONGODB_URI`, `JWT_SECRET`, `CORS_ORIGINS`, `ACCESS_TOKEN_TTL`, `SERVE_PUBLIC=false` trên Vercel. Kết nối MongoDB được giữ trong pool nhỏ và dùng chung promise giữa các request. Atlas đã seed nên không cần gửi mật khẩu seed lên host. Khi chạy local/hosting Node thông thường, `npm start` vẫn dùng `PORT` và lắng nghe `0.0.0.0`. Không đưa `.env`, URI có mật khẩu hoặc `node_modules` vào repository/gói nộp.
 
 `app.js` xuất `{ createApp }` để kiểm thử độc lập; `server.js` xuất `{ start }`. `createApp({ jwtSecret, accessTokenTtl, origins, publicDir })` cho phép truyền cấu hình test. `seed.js` xuất `seedData()` để seed kết nối test đang mở và `seed()` để đọc `.env`, kết nối rồi đóng kết nối.
