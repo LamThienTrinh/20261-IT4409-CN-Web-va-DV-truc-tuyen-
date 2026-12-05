@@ -28,4 +28,11 @@ Website học liệu và bài tập môn Công nghệ Web và Dịch vụ trực
   - Ứng dụng và mã JSX: `public/bai-tap/assignment-06/bai-1/`.
   - Báo cáo component, state lifting, props và lỗi trùng ID: `public/bai-tap/assignment-06/bao-cao/`.
 
+- Assignment 08: ứng dụng Fullstack quản lý người dùng và phân quyền RBAC bằng React CDN, Express, JWT và MongoDB.
+  - Tổng quan: `public/bai-tap/assignment-08/index.html`.
+  - Frontend: `public/bai-tap/assignment-08/app/`.
+  - Backend và kiểm thử: `assignment-08/` (xem README trong thư mục này).
+  - Chạy: `./assignment-08/setup.ps1 -Seed`, rồi `./assignment-08/start.ps1`.
+  - Báo cáo Word và source ZIP được liên kết từ trang tổng quan; ảnh minh chứng để khung có hướng dẫn chụp.
+
 Các trang deploy nằm trong `public/bai-tap/`.

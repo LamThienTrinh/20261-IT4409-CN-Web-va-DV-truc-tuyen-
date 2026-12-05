@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "nhom.manager@example.test",
+      "fullName": "Thay bằng họ tên thành viên nhóm đã xác nhận",
+      "phone": null,
+      "roles": ["user-manager"]
+    },
+    {
+      "email": "nhom.auditor@example.test",
+      "fullName": "Thay bằng họ tên thành viên nhóm đã xác nhận",
+      "phone": null,
+      "roles": ["auditor"]
+    }
+  ]
+}

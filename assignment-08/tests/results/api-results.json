@@ -1,0 +1,919 @@
+{
+  "startedAt": "2026-12-05T14:56:54.882Z",
+  "finishedAt": "2026-12-05T14:56:56.605Z",
+  "baseUrl": "http://localhost:3002/api/v1",
+  "passed": 61,
+  "failed": 0,
+  "requiredPassed": 24,
+  "requiredTotal": 24,
+  "required": [
+    {
+      "id": "T01",
+      "passed": true,
+      "requests": 1,
+      "actual": "401 UNAUTHENTICATED"
+    },
+    {
+      "id": "T02",
+      "passed": true,
+      "requests": 1,
+      "actual": "403 FORBIDDEN"
+    },
+    {
+      "id": "T03",
+      "passed": true,
+      "requests": 1,
+      "actual": "200"
+    },
+    {
+      "id": "T04",
+      "passed": true,
+      "requests": 1,
+      "actual": "200"
+    },
+    {
+      "id": "T05",
+      "passed": true,
+      "requests": 1,
+      "actual": "400 INVALID_QUERY_PARAMETER"
+    },
+    {
+      "id": "T06",
+      "passed": true,
+      "requests": 1,
+      "actual": "201"
+    },
+    {
+      "id": "T07",
+      "passed": true,
+      "requests": 1,
+      "actual": "409 EMAIL_ALREADY_EXISTS"
+    },
+    {
+      "id": "T08",
+      "passed": true,
+      "requests": 1,
+      "actual": "400 VALIDATION_ERROR"
+    },
+    {
+      "id": "T09",
+      "passed": true,
+      "requests": 1,
+      "actual": "403 PRIVILEGE_ESCALATION"
+    },
+    {
+      "id": "T10",
+      "passed": true,
+      "requests": 1,
+      "actual": "200"
+    },
+    {
+      "id": "T11",
+      "passed": true,
+      "requests": 1,
+      "actual": "400 VALIDATION_ERROR"
+    },
+    {
+      "id": "T12",
+      "passed": true,
+      "requests": 1,
+      "actual": "403 SELF_ACTION_FORBIDDEN"
+    },
+    {
+      "id": "T13",
+      "passed": true,
+      "requests": 3,
+      "actual": "204; 204; 200"
+    },
+    {
+      "id": "T14",
+      "passed": true,
+      "requests": 1,
+      "actual": "403 PRIVILEGE_ESCALATION"
+    },
+    {
+      "id": "T15",
+      "passed": true,
+      "requests": 2,
+      "actual": "204; 403 FORBIDDEN"
+    },
+    {
+      "id": "T16",
+      "passed": true,
+      "requests": 1,
+      "actual": "403 FORBIDDEN"
+    },
+    {
+      "id": "T17",
+      "passed": true,
+      "requests": 3,
+      "actual": "204; 404 USER_NOT_FOUND; 401 INVALID_CREDENTIALS"
+    },
+    {
+      "id": "T18",
+      "passed": true,
+      "requests": 1,
+      "actual": "404 USER_NOT_FOUND"
+    },
+    {
+      "id": "T19",
+      "passed": true,
+      "requests": 1,
+      "actual": "409 ROLE_CODE_EXISTS"
+    },
+    {
+      "id": "T20",
+      "passed": true,
+      "requests": 1,
+      "actual": "409 SYSTEM_ROLE_PROTECTED"
+    },
+    {
+      "id": "T21",
+      "passed": true,
+      "requests": 1,
+      "actual": "409 ROLE_IN_USE"
+    },
+    {
+      "id": "T22",
+      "passed": true,
+      "requests": 1,
+      "actual": "400 PERMISSION_NOT_FOUND"
+    },
+    {
+      "id": "T23",
+      "passed": true,
+      "requests": 1,
+      "actual": "403 FORBIDDEN"
+    },
+    {
+      "id": "T24",
+      "passed": true,
+      "requests": 1,
+      "actual": "400 MALFORMED_JSON"
+    }
+  ],
+  "results": [
+    {
+      "name": "Setup 01 - Đăng nhập super-admin",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 228,
+      "passed": true,
+      "durationMs": 170.36
+    },
+    {
+      "name": "Setup 02 - Đăng nhập user-manager",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 228,
+      "passed": true,
+      "durationMs": 80.51
+    },
+    {
+      "name": "Setup 03 - Đăng nhập auditor",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 228,
+      "passed": true,
+      "durationMs": 63.7
+    },
+    {
+      "name": "Setup 04 - Đăng nhập member",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 228,
+      "passed": true,
+      "durationMs": 103.68
+    },
+    {
+      "name": "Setup 05 - Lấy ID các vai trò",
+      "method": "GET",
+      "path": "/roles?limit=100",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 1578,
+      "passed": true,
+      "durationMs": 59.19
+    },
+    {
+      "name": "Setup 06 - Lấy ID người quản lý",
+      "method": "GET",
+      "path": "/me",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 476,
+      "passed": true,
+      "durationMs": 14.84
+    },
+    {
+      "name": "Setup 07 - Tạo dữ liệu tìm kiếm riêng",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 201,
+      "actualStatus": 201,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 342,
+      "passed": true,
+      "durationMs": 113.41
+    },
+    {
+      "name": "Setup 08 - Tạo người quản lý tạm để thử thu hồi quyền",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 201,
+      "actualStatus": 201,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 361,
+      "passed": true,
+      "durationMs": 130.65
+    },
+    {
+      "name": "Setup 09 - Token của người quản lý tạm",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 228,
+      "passed": true,
+      "durationMs": 92.55
+    },
+    {
+      "name": "Setup 10 - Tạo vai trò tùy chỉnh để kiểm tra",
+      "method": "POST",
+      "path": "/roles",
+      "expectedStatus": 201,
+      "actualStatus": 201,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 284,
+      "passed": true,
+      "durationMs": 15.23
+    },
+    {
+      "name": "Setup 11 - Gán vai trò tùy chỉnh vào tài khoản tạm",
+      "method": "PUT",
+      "path": "/users/{{searchId}}/roles/{{customRoleId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 23.17
+    },
+    {
+      "name": "T01 - Thiếu token",
+      "method": "GET",
+      "path": "/users",
+      "expectedStatus": 401,
+      "actualStatus": 401,
+      "errorCode": "UNAUTHENTICATED",
+      "issues": [],
+      "bytes": 114,
+      "passed": true,
+      "durationMs": 1.78
+    },
+    {
+      "name": "T02 - Member không được xem danh sách",
+      "method": "GET",
+      "path": "/users",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "FORBIDDEN",
+      "issues": [],
+      "bytes": 117,
+      "passed": true,
+      "durationMs": 6.16
+    },
+    {
+      "name": "T03 - Phân trang và sắp xếp",
+      "method": "GET",
+      "path": "/users?page=2&limit=3&sort=fullName",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 1139,
+      "passed": true,
+      "durationMs": 14.42
+    },
+    {
+      "name": "T04 - Tìm kiếm và lọc trạng thái",
+      "method": "GET",
+      "path": "/users?q=nguyen&status=active",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 1538,
+      "passed": true,
+      "durationMs": 20.26
+    },
+    {
+      "name": "T05 - Giới hạn số dòng không hợp lệ",
+      "method": "GET",
+      "path": "/users?limit=500",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorCode": "INVALID_QUERY_PARAMETER",
+      "issues": [
+        {
+          "field": "limit",
+          "issue": "OUT_OF_RANGE"
+        }
+      ],
+      "bytes": 215,
+      "passed": true,
+      "durationMs": 9.95
+    },
+    {
+      "name": "T06 - Tạo người dùng hợp lệ",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 201,
+      "actualStatus": 201,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 344,
+      "passed": true,
+      "durationMs": 131.39
+    },
+    {
+      "name": "T07 - Trùng email",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 409,
+      "actualStatus": 409,
+      "errorCode": "EMAIL_ALREADY_EXISTS",
+      "issues": [],
+      "bytes": 86,
+      "passed": true,
+      "durationMs": 17.42
+    },
+    {
+      "name": "T08 - Mật khẩu yếu",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorCode": "VALIDATION_ERROR",
+      "issues": [
+        {
+          "field": "password",
+          "issue": "WEAK_PASSWORD"
+        }
+      ],
+      "bytes": 281,
+      "passed": true,
+      "durationMs": 9.97
+    },
+    {
+      "name": "T09 - Không được tạo super-admin vượt quyền",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "PRIVILEGE_ESCALATION",
+      "issues": [],
+      "bytes": 157,
+      "passed": true,
+      "durationMs": 10.81
+    },
+    {
+      "name": "T10 - PATCH chỉ đổi trường được gửi",
+      "method": "PATCH",
+      "path": "/users/{{targetId}}",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 344,
+      "passed": true,
+      "durationMs": 23.51
+    },
+    {
+      "name": "T11 - Chặn mass assignment roles",
+      "method": "PATCH",
+      "path": "/users/{{targetId}}",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorCode": "VALIDATION_ERROR",
+      "issues": [
+        {
+          "field": "roles",
+          "issue": "FIELD_NOT_ALLOWED"
+        }
+      ],
+      "bytes": 228,
+      "passed": true,
+      "durationMs": 18.22
+    },
+    {
+      "name": "T12 - Không được tự khóa",
+      "method": "PATCH",
+      "path": "/users/{{managerId}}",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "SELF_ACTION_FORBIDDEN",
+      "issues": [],
+      "bytes": 110,
+      "passed": true,
+      "durationMs": 23.41
+    },
+    {
+      "name": "T13a - Gán auditor lần 1",
+      "method": "PUT",
+      "path": "/users/{{targetId}}/roles/{{auditorRoleId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 24.69
+    },
+    {
+      "name": "T13b - Gán auditor lần 2 vẫn 204",
+      "method": "PUT",
+      "path": "/users/{{targetId}}/roles/{{auditorRoleId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 23.56
+    },
+    {
+      "name": "T13c - Vai trò không bị trùng",
+      "method": "GET",
+      "path": "/users/{{targetId}}/roles",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 185,
+      "passed": true,
+      "durationMs": 17.83
+    },
+    {
+      "name": "T14 - Không được gán super-admin vượt quyền",
+      "method": "PUT",
+      "path": "/users/{{targetId}}/roles/{{superadminRoleId}}",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "PRIVILEGE_ESCALATION",
+      "issues": [],
+      "bytes": 177,
+      "passed": true,
+      "durationMs": 19.46
+    },
+    {
+      "name": "T15a - Admin thu hồi vai trò của tài khoản tạm",
+      "method": "DELETE",
+      "path": "/users/{{revokeId}}/roles/{{usermanagerRoleId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 24.46
+    },
+    {
+      "name": "T15b - Token cũ mất quyền ngay",
+      "method": "GET",
+      "path": "/users",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "FORBIDDEN",
+      "issues": [],
+      "bytes": 117,
+      "passed": true,
+      "durationMs": 6.34
+    },
+    {
+      "name": "T16 - User-manager không được xóa người dùng",
+      "method": "DELETE",
+      "path": "/users/{{targetId}}",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "FORBIDDEN",
+      "issues": [],
+      "bytes": 119,
+      "passed": true,
+      "durationMs": 9.44
+    },
+    {
+      "name": "T17a - Super-admin xóa mềm",
+      "method": "DELETE",
+      "path": "/users/{{targetId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 22.73
+    },
+    {
+      "name": "T17b - Người dùng đã xóa trả 404",
+      "method": "GET",
+      "path": "/users/{{targetId}}",
+      "expectedStatus": 404,
+      "actualStatus": 404,
+      "errorCode": "USER_NOT_FOUND",
+      "issues": [],
+      "bytes": 82,
+      "passed": true,
+      "durationMs": 12.4
+    },
+    {
+      "name": "T17c - Người dùng đã xóa không đăng nhập được",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "expectedStatus": 401,
+      "actualStatus": 401,
+      "errorCode": "INVALID_CREDENTIALS",
+      "issues": [],
+      "bytes": 93,
+      "passed": true,
+      "durationMs": 7.47
+    },
+    {
+      "name": "T18 - ID không phải ObjectId trả 404",
+      "method": "GET",
+      "path": "/users/abc",
+      "expectedStatus": 404,
+      "actualStatus": 404,
+      "errorCode": "USER_NOT_FOUND",
+      "issues": [],
+      "bytes": 82,
+      "passed": true,
+      "durationMs": 10.1
+    },
+    {
+      "name": "T19 - Trùng mã vai trò",
+      "method": "POST",
+      "path": "/roles",
+      "expectedStatus": 409,
+      "actualStatus": 409,
+      "errorCode": "ROLE_CODE_EXISTS",
+      "issues": [],
+      "bytes": 80,
+      "passed": true,
+      "durationMs": 17.13
+    },
+    {
+      "name": "T20 - Bảo vệ bộ quyền vai trò hệ thống",
+      "method": "PUT",
+      "path": "/roles/{{memberRoleId}}/permissions",
+      "expectedStatus": 409,
+      "actualStatus": 409,
+      "errorCode": "SYSTEM_ROLE_PROTECTED",
+      "issues": [],
+      "bytes": 121,
+      "passed": true,
+      "durationMs": 17.53
+    },
+    {
+      "name": "T21 - Không xóa vai trò đang dùng",
+      "method": "DELETE",
+      "path": "/roles/{{customRoleId}}",
+      "expectedStatus": 409,
+      "actualStatus": 409,
+      "errorCode": "ROLE_IN_USE",
+      "issues": [],
+      "bytes": 131,
+      "passed": true,
+      "durationMs": 14.64
+    },
+    {
+      "name": "T22 - Quyền không tồn tại",
+      "method": "PUT",
+      "path": "/roles/{{customRoleId}}/permissions",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorCode": "PERMISSION_NOT_FOUND",
+      "issues": [
+        {
+          "field": "permissions",
+          "issue": "NOT_FOUND"
+        }
+      ],
+      "bytes": 197,
+      "passed": true,
+      "durationMs": 13.34
+    },
+    {
+      "name": "T23 - Không tin header X-User-Role",
+      "method": "GET",
+      "path": "/users",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "FORBIDDEN",
+      "issues": [],
+      "bytes": 117,
+      "passed": true,
+      "durationMs": 7.98
+    },
+    {
+      "name": "T24 - JSON sai cú pháp",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorCode": "MALFORMED_JSON",
+      "issues": [],
+      "bytes": 83,
+      "passed": true,
+      "durationMs": 4.17
+    },
+    {
+      "name": "E01 - Ký tự regex được thoát an toàn",
+      "method": "GET",
+      "path": "/users?q=%28%28%28",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 70,
+      "passed": true,
+      "durationMs": 11.24
+    },
+    {
+      "name": "E02 - Email đã xóa mềm vẫn duy nhất",
+      "method": "POST",
+      "path": "/users",
+      "expectedStatus": 409,
+      "actualStatus": 409,
+      "errorCode": "EMAIL_ALREADY_EXISTS",
+      "issues": [],
+      "bytes": 86,
+      "passed": true,
+      "durationMs": 8.48
+    },
+    {
+      "name": "E03 - Không tự xóa tài khoản",
+      "method": "GET",
+      "path": "/me",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 538,
+      "passed": true,
+      "durationMs": 8.62
+    },
+    {
+      "name": "E04 - Không tự xóa tài khoản",
+      "method": "DELETE",
+      "path": "/users/{{adminId}}",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "SELF_ACTION_FORBIDDEN",
+      "issues": [],
+      "bytes": 109,
+      "passed": true,
+      "durationMs": 16.17
+    },
+    {
+      "name": "E05 - Không tự gỡ vai trò",
+      "method": "DELETE",
+      "path": "/users/{{adminId}}/roles/{{superadminRoleId}}",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "SELF_ACTION_FORBIDDEN",
+      "issues": [],
+      "bytes": 105,
+      "passed": true,
+      "durationMs": 23.45
+    },
+    {
+      "name": "E06 - Khóa tài khoản tạm",
+      "method": "PATCH",
+      "path": "/users/{{searchId}}",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 435,
+      "passed": true,
+      "durationMs": 20.89
+    },
+    {
+      "name": "E07 - Tài khoản khóa không được đăng nhập",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "expectedStatus": 403,
+      "actualStatus": 403,
+      "errorCode": "ACCOUNT_LOCKED",
+      "issues": [],
+      "bytes": 118,
+      "passed": true,
+      "durationMs": 69.37
+    },
+    {
+      "name": "E08 - Không đổi được code vai trò",
+      "method": "PATCH",
+      "path": "/roles/{{customRoleId}}",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorCode": "VALIDATION_ERROR",
+      "issues": [
+        {
+          "field": "code",
+          "issue": "FIELD_NOT_ALLOWED"
+        }
+      ],
+      "bytes": 226,
+      "passed": true,
+      "durationMs": 8.23
+    },
+    {
+      "name": "E09 - Lấy danh mục quyền",
+      "method": "GET",
+      "path": "/permissions?resource=users",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 474,
+      "passed": true,
+      "durationMs": 11.22
+    },
+    {
+      "name": "E10 - Lấy quyền của vai trò",
+      "method": "GET",
+      "path": "/roles/{{customRoleId}}/permissions",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 152,
+      "passed": true,
+      "durationMs": 9.44
+    },
+    {
+      "name": "E11 - Preflight cho phép origin local",
+      "method": "OPTIONS",
+      "path": "/users/{{searchId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 1.85
+    },
+    {
+      "name": "E12 - Origin khác không nhận quyền CORS",
+      "method": "GET",
+      "path": "/me",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 538,
+      "passed": true,
+      "durationMs": 7.56
+    },
+    {
+      "name": "E13 - Sửa tên vai trò và giữ nguyên mã",
+      "method": "PATCH",
+      "path": "/roles/{{customRoleId}}",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 270,
+      "passed": true,
+      "durationMs": 14.02
+    },
+    {
+      "name": "E14 - Thay toàn bộ quyền của vai trò tùy chỉnh",
+      "method": "PUT",
+      "path": "/roles/{{customRoleId}}/permissions",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 283,
+      "passed": true,
+      "durationMs": 14.92
+    },
+    {
+      "name": "E15 - Chi tiết vai trò cập nhật",
+      "method": "GET",
+      "path": "/roles/{{customRoleId}}",
+      "expectedStatus": 200,
+      "actualStatus": 200,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 283,
+      "passed": true,
+      "durationMs": 13.24
+    },
+    {
+      "name": "E16 - Không xóa vai trò hệ thống",
+      "method": "DELETE",
+      "path": "/roles/{{auditorRoleId}}",
+      "expectedStatus": 409,
+      "actualStatus": 409,
+      "errorCode": "SYSTEM_ROLE_PROTECTED",
+      "issues": [],
+      "bytes": 95,
+      "passed": true,
+      "durationMs": 10.5
+    },
+    {
+      "name": "E17 - Endpoint không tồn tại có lỗi chuẩn",
+      "method": "GET",
+      "path": "/not-an-endpoint",
+      "expectedStatus": 404,
+      "actualStatus": 404,
+      "errorCode": "ENDPOINT_NOT_FOUND",
+      "issues": [],
+      "bytes": 80,
+      "passed": true,
+      "durationMs": 2.6
+    },
+    {
+      "name": "E18 - Query không được phép sắp xếp theo mật khẩu",
+      "method": "GET",
+      "path": "/users?sort=password",
+      "expectedStatus": 400,
+      "actualStatus": 400,
+      "errorCode": "INVALID_QUERY_PARAMETER",
+      "issues": [
+        {
+          "field": "sort",
+          "issue": "FIELD_NOT_SORTABLE"
+        }
+      ],
+      "bytes": 211,
+      "passed": true,
+      "durationMs": 9.47
+    },
+    {
+      "name": "Cleanup 01 - Xóa tài khoản tìm kiếm tạm",
+      "method": "DELETE",
+      "path": "/users/{{searchId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 19.25
+    },
+    {
+      "name": "Cleanup 02 - Xóa tài khoản thu hồi quyền tạm",
+      "method": "DELETE",
+      "path": "/users/{{revokeId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 13.46
+    },
+    {
+      "name": "Cleanup 03 - Xóa vai trò tùy chỉnh của lần chạy này",
+      "method": "DELETE",
+      "path": "/roles/{{customRoleId}}",
+      "expectedStatus": 204,
+      "actualStatus": 204,
+      "errorCode": null,
+      "issues": [],
+      "bytes": 0,
+      "passed": true,
+      "durationMs": 17.13
+    }
+  ]
+}

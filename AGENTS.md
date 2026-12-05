@@ -1,0 +1,30 @@
+# IT4409 course project
+
+- Repository: `LamThienTrinh/20261-IT4409-CN-Web-va-DV-truc-tuyen-`, working branch `main`.
+- Owner: Trịnh Thiên Lam, MSSV20235359. Use the confirmed owner details in the `it4409-assignment-publisher` skill when needed.
+- Apply `C:/Users/Dang/.codex/skills/it4409-assignment-publisher/SKILL.md` for course assignments. The user explicitly requested this skill and asked not to use `lab-assignment` for this project task.
+
+## Established publishing workflow
+
+- The existing hosting project is **Vercel**, connected to this GitHub repository. Earlier Assignment06 publishes used commits `c61f562`, `1a58253` and `6112c6b`, pushed to `main`; Vercel deployed them automatically.
+- Production website: `https://www.lamthientrinh256.id.vn/`. The project also has a Vercel-generated domain recorded in Assignment01.
+- Existing site configuration: repository root `./`, framework Other, static output `public/`.
+- Keep using this hosting project and domain for new assignments. Inspect the actual settings before changing them. Do not require a separate Render/Railway account when the existing Vercel deployment can handle the work.
+- When the user requests publication, carry through the requested commit/push, follow deployment status and verify the actual production URLs. Do not call localhost output published.
+
+## Assignment08
+
+- Frontend: `public/bai-tap/assignment-08/app/`; overview at `public/bai-tap/assignment-08/`.
+- Backend: `assignment-08/backend/`, Express/Mongoose, API `/api/v1`.
+- Database: MongoDB Atlas, database `it4409_rbac`. Private URI in root `atlas-credentials.env`; local app config in `assignment-08/backend/.env`. Never commit or print their secrets.
+- Online backend should use Vercel Functions with MongoDB connections cached between requests. Keep secrets in Vercel environment variables.
+- Seed includes real owner plus clearly marked synthetic `example.test` accounts. Actual group/classmate data still needs confirmation before final submission.
+- Reports are DOCX based on `ass8/Ex3-RBAC-MaSV-HoTenSV.docx`. Final local deliverables are in `ass8/submission/`; public download copies are in the assignment's `files/` directory.
+- User will capture all images: keep S00–S19 placeholders with concrete capture/insertion instructions. Leave the personal reflection, AI disclosure, self-assessment and signature fields for the user.
+- Combined private submission/deployment guide: `docs/HUONG-DAN-NOP-ASSIGNMENT-08.md`. Keep `docs/`, `ass8/`, env files and dependencies out of Git.
+
+## Verification
+
+- API scenarios and Postman collection: `assignment-08/tests/`. Required T01–T24 and supporting checks use disposable test identities and clean up only those identities.
+- Run meaningful checks against the deployed API after publication. Keep local and online results distinct; do not write online claims from local measurements.
+- Render and inspect every final DOCX page after report changes. Preserve the source template.

@@ -7,3 +7,12 @@ ass5/
 node_modules/
 docs/
 Assignment 01-Domain, host, repo - 20261.pdf
+
+# Local database credentials
+atlas-credentials.env
+.env
+.env.*
+!.env.example
+
+# Original Assignment 08 brief and local submission copies
+ass8/

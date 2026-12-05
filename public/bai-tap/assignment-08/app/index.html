@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ứng dụng quản lý người dùng và phân quyền RBAC, Assignment 08 IT4409.">
+  <title>Quản lý người dùng &amp; phân quyền · Assignment 08</title>
+  <link rel="stylesheet" href="app.css">
+  <script>
+    function showRuntimeError() {
+      window.addEventListener('DOMContentLoaded', function () {
+        document.getElementById('runtime-error').hidden = false;
+        document.getElementById('root').hidden = true;
+      }, { once: true });
+    }
+  </script>
+  <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" onerror="showRuntimeError()"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" onerror="showRuntimeError()"></script>
+  <script crossorigin src="https://unpkg.com/@babel/standalone@7.26.10/babel.min.js" onerror="showRuntimeError()"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.13.2/dist/axios.min.js" onerror="showRuntimeError()"></script>
+  <script src="config.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Đến nội dung chính</a>
+  <div class="course-bar">
+    <a class="course-home" href="/" aria-label="L — Trang chủ IT4409">L</a>
+    <a href="../">Assignment 08 <span aria-hidden="true">/</span> Fullstack RBAC</a>
+    <span class="course-label">IT4409</span>
+  </div>
+  <main id="main" class="app-shell">
+    <div id="runtime-error" class="message error" role="alert" hidden>
+      <h1>Chưa tải được ứng dụng</h1>
+      <p>Không thể tải thư viện từ CDN. Kiểm tra kết nối mạng rồi tải lại trang.</p>
+      <a href="index.html">Tải lại trang</a>
+    </div>
+    <div id="root"><p class="boot-message" role="status">Đang khởi động ứng dụng…</p></div>
+    <noscript><p class="message error">Bật JavaScript để sử dụng ứng dụng.</p></noscript>
+  </main>
+  <footer class="app-footer">Assignment 08 <span aria-hidden="true">—</span> Quản lý người dùng và phân quyền theo vai trò</footer>
+  <script type="text/babel" data-presets="react" src="app.jsx"></script>
+</body>
+</html>

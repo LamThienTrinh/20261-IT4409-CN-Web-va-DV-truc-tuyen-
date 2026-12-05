@@ -1,0 +1,21 @@
+{
+  "observedAt": "2026-12-05T14:57:29.908Z",
+  "baseUrl": "http://localhost:3002/api/v1",
+  "source": "newman-console.txt",
+  "requests": {
+    "executed": 61,
+    "failed": 0
+  },
+  "test-scripts": {
+    "executed": 61,
+    "failed": 0
+  },
+  "prerequest-scripts": {
+    "executed": 1,
+    "failed": 0
+  },
+  "assertions": {
+    "executed": 61,
+    "failed": 0
+  }
+}
