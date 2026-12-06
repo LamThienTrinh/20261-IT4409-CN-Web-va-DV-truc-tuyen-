@@ -1,0 +1,726 @@
+{
+  "startedAt": "2026-12-06T08:53:50.791Z",
+  "finishedAt": "2026-12-06T08:55:16.317Z",
+  "baseUrl": "https://www.lamthientrinh256.id.vn/api/v1",
+  "stats": {
+    "iterations": {
+      "total": 1,
+      "pending": 0,
+      "failed": 0
+    },
+    "items": {
+      "total": 61,
+      "pending": 0,
+      "failed": 0
+    },
+    "scripts": {
+      "total": 62,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequests": {
+      "total": 61,
+      "pending": 0,
+      "failed": 0
+    },
+    "requests": {
+      "total": 61,
+      "pending": 0,
+      "failed": 0
+    },
+    "tests": {
+      "total": 61,
+      "pending": 0,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 61,
+      "pending": 0,
+      "failed": 0
+    },
+    "testScripts": {
+      "total": 61,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequestScripts": {
+      "total": 1,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "results": [
+    {
+      "name": "Setup 01 - Đăng nhập super-admin",
+      "status": 200,
+      "durationMs": 3123,
+      "assertions": [
+        {
+          "name": "Setup 01 - Đăng nhập super-admin",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 02 - Đăng nhập user-manager",
+      "status": 200,
+      "durationMs": 872,
+      "assertions": [
+        {
+          "name": "Setup 02 - Đăng nhập user-manager",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 03 - Đăng nhập auditor",
+      "status": 200,
+      "durationMs": 793,
+      "assertions": [
+        {
+          "name": "Setup 03 - Đăng nhập auditor",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 04 - Đăng nhập member",
+      "status": 200,
+      "durationMs": 883,
+      "assertions": [
+        {
+          "name": "Setup 04 - Đăng nhập member",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 05 - Lấy ID các vai trò",
+      "status": 200,
+      "durationMs": 3590,
+      "assertions": [
+        {
+          "name": "Setup 05 - Lấy ID các vai trò",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 06 - Lấy ID người quản lý",
+      "status": 200,
+      "durationMs": 690,
+      "assertions": [
+        {
+          "name": "Setup 06 - Lấy ID người quản lý",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 07 - Tạo dữ liệu tìm kiếm riêng",
+      "status": 201,
+      "durationMs": 1882,
+      "assertions": [
+        {
+          "name": "Setup 07 - Tạo dữ liệu tìm kiếm riêng",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 08 - Tạo người quản lý tạm để thử thu hồi quyền",
+      "status": 201,
+      "durationMs": 1862,
+      "assertions": [
+        {
+          "name": "Setup 08 - Tạo người quản lý tạm để thử thu hồi quyền",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 09 - Token của người quản lý tạm",
+      "status": 200,
+      "durationMs": 784,
+      "assertions": [
+        {
+          "name": "Setup 09 - Token của người quản lý tạm",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 10 - Tạo vai trò tùy chỉnh để kiểm tra",
+      "status": 201,
+      "durationMs": 1589,
+      "assertions": [
+        {
+          "name": "Setup 10 - Tạo vai trò tùy chỉnh để kiểm tra",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Setup 11 - Gán vai trò tùy chỉnh vào tài khoản tạm",
+      "status": 204,
+      "durationMs": 1964,
+      "assertions": [
+        {
+          "name": "Setup 11 - Gán vai trò tùy chỉnh vào tài khoản tạm",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T01 - Thiếu token",
+      "status": 401,
+      "durationMs": 333,
+      "assertions": [
+        {
+          "name": "T01 - Thiếu token",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T02 - Member không được xem danh sách",
+      "status": 403,
+      "durationMs": 666,
+      "assertions": [
+        {
+          "name": "T02 - Member không được xem danh sách",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T03 - Phân trang và sắp xếp",
+      "status": 200,
+      "durationMs": 1130,
+      "assertions": [
+        {
+          "name": "T03 - Phân trang và sắp xếp",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T04 - Tìm kiếm và lọc trạng thái",
+      "status": 200,
+      "durationMs": 1082,
+      "assertions": [
+        {
+          "name": "T04 - Tìm kiếm và lọc trạng thái",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T05 - Giới hạn số dòng không hợp lệ",
+      "status": 400,
+      "durationMs": 765,
+      "assertions": [
+        {
+          "name": "T05 - Giới hạn số dòng không hợp lệ",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T06 - Tạo người dùng hợp lệ",
+      "status": 201,
+      "durationMs": 1791,
+      "assertions": [
+        {
+          "name": "T06 - Tạo người dùng hợp lệ",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T07 - Trùng email",
+      "status": 409,
+      "durationMs": 1265,
+      "assertions": [
+        {
+          "name": "T07 - Trùng email",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T08 - Mật khẩu yếu",
+      "status": 400,
+      "durationMs": 766,
+      "assertions": [
+        {
+          "name": "T08 - Mật khẩu yếu",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T09 - Không được tạo super-admin vượt quyền",
+      "status": 403,
+      "durationMs": 1079,
+      "assertions": [
+        {
+          "name": "T09 - Không được tạo super-admin vượt quyền",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T10 - PATCH chỉ đổi trường được gửi",
+      "status": 200,
+      "durationMs": 1869,
+      "assertions": [
+        {
+          "name": "T10 - PATCH chỉ đổi trường được gửi",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T11 - Chặn mass assignment roles",
+      "status": 400,
+      "durationMs": 1058,
+      "assertions": [
+        {
+          "name": "T11 - Chặn mass assignment roles",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T12 - Không được tự khóa",
+      "status": 403,
+      "durationMs": 1751,
+      "assertions": [
+        {
+          "name": "T12 - Không được tự khóa",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T13a - Gán auditor lần 1",
+      "status": 204,
+      "durationMs": 1965,
+      "assertions": [
+        {
+          "name": "T13a - Gán auditor lần 1",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T13b - Gán auditor lần 2 vẫn 204",
+      "status": 204,
+      "durationMs": 2049,
+      "assertions": [
+        {
+          "name": "T13b - Gán auditor lần 2 vẫn 204",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T13c - Vai trò không bị trùng",
+      "status": 200,
+      "durationMs": 1183,
+      "assertions": [
+        {
+          "name": "T13c - Vai trò không bị trùng",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T14 - Không được gán super-admin vượt quyền",
+      "status": 403,
+      "durationMs": 1701,
+      "assertions": [
+        {
+          "name": "T14 - Không được gán super-admin vượt quyền",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T15a - Admin thu hồi vai trò của tài khoản tạm",
+      "status": 204,
+      "durationMs": 2371,
+      "assertions": [
+        {
+          "name": "T15a - Admin thu hồi vai trò của tài khoản tạm",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T15b - Token cũ mất quyền ngay",
+      "status": 403,
+      "durationMs": 807,
+      "assertions": [
+        {
+          "name": "T15b - Token cũ mất quyền ngay",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T16 - User-manager không được xóa người dùng",
+      "status": 403,
+      "durationMs": 686,
+      "assertions": [
+        {
+          "name": "T16 - User-manager không được xóa người dùng",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T17a - Super-admin xóa mềm",
+      "status": 204,
+      "durationMs": 2092,
+      "assertions": [
+        {
+          "name": "T17a - Super-admin xóa mềm",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T17b - Người dùng đã xóa trả 404",
+      "status": 404,
+      "durationMs": 881,
+      "assertions": [
+        {
+          "name": "T17b - Người dùng đã xóa trả 404",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T17c - Người dùng đã xóa không đăng nhập được",
+      "status": 401,
+      "durationMs": 527,
+      "assertions": [
+        {
+          "name": "T17c - Người dùng đã xóa không đăng nhập được",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T18 - ID không phải ObjectId trả 404",
+      "status": 404,
+      "durationMs": 687,
+      "assertions": [
+        {
+          "name": "T18 - ID không phải ObjectId trả 404",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T19 - Trùng mã vai trò",
+      "status": 409,
+      "durationMs": 1313,
+      "assertions": [
+        {
+          "name": "T19 - Trùng mã vai trò",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T20 - Bảo vệ bộ quyền vai trò hệ thống",
+      "status": 409,
+      "durationMs": 1828,
+      "assertions": [
+        {
+          "name": "T20 - Bảo vệ bộ quyền vai trò hệ thống",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T21 - Không xóa vai trò đang dùng",
+      "status": 409,
+      "durationMs": 1858,
+      "assertions": [
+        {
+          "name": "T21 - Không xóa vai trò đang dùng",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T22 - Quyền không tồn tại",
+      "status": 400,
+      "durationMs": 1069,
+      "assertions": [
+        {
+          "name": "T22 - Quyền không tồn tại",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T23 - Không tin header X-User-Role",
+      "status": 403,
+      "durationMs": 700,
+      "assertions": [
+        {
+          "name": "T23 - Không tin header X-User-Role",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "T24 - JSON sai cú pháp",
+      "status": 400,
+      "durationMs": 264,
+      "assertions": [
+        {
+          "name": "T24 - JSON sai cú pháp",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E01 - Ký tự regex được thoát an toàn",
+      "status": 200,
+      "durationMs": 2067,
+      "assertions": [
+        {
+          "name": "E01 - Ký tự regex được thoát an toàn",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E02 - Email đã xóa mềm vẫn duy nhất",
+      "status": 409,
+      "durationMs": 1285,
+      "assertions": [
+        {
+          "name": "E02 - Email đã xóa mềm vẫn duy nhất",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E03 - Không tự xóa tài khoản",
+      "status": 200,
+      "durationMs": 645,
+      "assertions": [
+        {
+          "name": "E03 - Không tự xóa tài khoản",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E04 - Không tự xóa tài khoản",
+      "status": 403,
+      "durationMs": 1644,
+      "assertions": [
+        {
+          "name": "E04 - Không tự xóa tài khoản",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E05 - Không tự gỡ vai trò",
+      "status": 403,
+      "durationMs": 1986,
+      "assertions": [
+        {
+          "name": "E05 - Không tự gỡ vai trò",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E06 - Khóa tài khoản tạm",
+      "status": 200,
+      "durationMs": 2077,
+      "assertions": [
+        {
+          "name": "E06 - Khóa tài khoản tạm",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E07 - Tài khoản khóa không được đăng nhập",
+      "status": 403,
+      "durationMs": 577,
+      "assertions": [
+        {
+          "name": "E07 - Tài khoản khóa không được đăng nhập",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E08 - Không đổi được code vai trò",
+      "status": 400,
+      "durationMs": 940,
+      "assertions": [
+        {
+          "name": "E08 - Không đổi được code vai trò",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E09 - Lấy danh mục quyền",
+      "status": 200,
+      "durationMs": 849,
+      "assertions": [
+        {
+          "name": "E09 - Lấy danh mục quyền",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E10 - Lấy quyền của vai trò",
+      "status": 200,
+      "durationMs": 1061,
+      "assertions": [
+        {
+          "name": "E10 - Lấy quyền của vai trò",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E11 - Preflight cho phép origin local",
+      "status": 204,
+      "durationMs": 317,
+      "assertions": [
+        {
+          "name": "E11 - Preflight cho phép origin local",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E12 - Origin khác không nhận quyền CORS",
+      "status": 200,
+      "durationMs": 642,
+      "assertions": [
+        {
+          "name": "E12 - Origin khác không nhận quyền CORS",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E13 - Sửa tên vai trò và giữ nguyên mã",
+      "status": 200,
+      "durationMs": 1794,
+      "assertions": [
+        {
+          "name": "E13 - Sửa tên vai trò và giữ nguyên mã",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E14 - Thay toàn bộ quyền của vai trò tùy chỉnh",
+      "status": 200,
+      "durationMs": 1842,
+      "assertions": [
+        {
+          "name": "E14 - Thay toàn bộ quyền của vai trò tùy chỉnh",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E15 - Chi tiết vai trò cập nhật",
+      "status": 200,
+      "durationMs": 1067,
+      "assertions": [
+        {
+          "name": "E15 - Chi tiết vai trò cập nhật",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E16 - Không xóa vai trò hệ thống",
+      "status": 409,
+      "durationMs": 1299,
+      "assertions": [
+        {
+          "name": "E16 - Không xóa vai trò hệ thống",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E17 - Endpoint không tồn tại có lỗi chuẩn",
+      "status": 404,
+      "durationMs": 260,
+      "assertions": [
+        {
+          "name": "E17 - Endpoint không tồn tại có lỗi chuẩn",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "E18 - Query không được phép sắp xếp theo mật khẩu",
+      "status": 400,
+      "durationMs": 746,
+      "assertions": [
+        {
+          "name": "E18 - Query không được phép sắp xếp theo mật khẩu",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Cleanup 01 - Xóa tài khoản tìm kiếm tạm",
+      "status": 204,
+      "durationMs": 1980,
+      "assertions": [
+        {
+          "name": "Cleanup 01 - Xóa tài khoản tìm kiếm tạm",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Cleanup 02 - Xóa tài khoản thu hồi quyền tạm",
+      "status": 204,
+      "durationMs": 1624,
+      "assertions": [
+        {
+          "name": "Cleanup 02 - Xóa tài khoản thu hồi quyền tạm",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "Cleanup 03 - Xóa vai trò tùy chỉnh của lần chạy này",
+      "status": 204,
+      "durationMs": 1620,
+      "assertions": [
+        {
+          "name": "Cleanup 03 - Xóa vai trò tùy chỉnh của lần chạy này",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "failed": 0
+}

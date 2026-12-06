@@ -1,0 +1,63 @@
+PASS Setup 01 - Đăng nhập super-admin: 200
+PASS Setup 02 - Đăng nhập user-manager: 200
+PASS Setup 03 - Đăng nhập auditor: 200
+PASS Setup 04 - Đăng nhập member: 200
+PASS Setup 05 - Lấy ID các vai trò: 200
+PASS Setup 06 - Lấy ID người quản lý: 200
+PASS Setup 07 - Tạo dữ liệu tìm kiếm riêng: 201
+PASS Setup 08 - Tạo người quản lý tạm để thử thu hồi quyền: 201
+PASS Setup 09 - Token của người quản lý tạm: 200
+PASS Setup 10 - Tạo vai trò tùy chỉnh để kiểm tra: 201
+PASS Setup 11 - Gán vai trò tùy chỉnh vào tài khoản tạm: 204
+PASS T01 - Thiếu token: 401 UNAUTHENTICATED
+PASS T02 - Member không được xem danh sách: 403 FORBIDDEN
+PASS T03 - Phân trang và sắp xếp: 200
+PASS T04 - Tìm kiếm và lọc trạng thái: 200
+PASS T05 - Giới hạn số dòng không hợp lệ: 400 INVALID_QUERY_PARAMETER
+PASS T06 - Tạo người dùng hợp lệ: 201
+PASS T07 - Trùng email: 409 EMAIL_ALREADY_EXISTS
+PASS T08 - Mật khẩu yếu: 400 VALIDATION_ERROR
+PASS T09 - Không được tạo super-admin vượt quyền: 403 PRIVILEGE_ESCALATION
+PASS T10 - PATCH chỉ đổi trường được gửi: 200
+PASS T11 - Chặn mass assignment roles: 400 VALIDATION_ERROR
+PASS T12 - Không được tự khóa: 403 SELF_ACTION_FORBIDDEN
+PASS T13a - Gán auditor lần 1: 204
+PASS T13b - Gán auditor lần 2 vẫn 204: 204
+PASS T13c - Vai trò không bị trùng: 200
+PASS T14 - Không được gán super-admin vượt quyền: 403 PRIVILEGE_ESCALATION
+PASS T15a - Admin thu hồi vai trò của tài khoản tạm: 204
+PASS T15b - Token cũ mất quyền ngay: 403 FORBIDDEN
+PASS T16 - User-manager không được xóa người dùng: 403 FORBIDDEN
+PASS T17a - Super-admin xóa mềm: 204
+PASS T17b - Người dùng đã xóa trả 404: 404 USER_NOT_FOUND
+PASS T17c - Người dùng đã xóa không đăng nhập được: 401 INVALID_CREDENTIALS
+PASS T18 - ID không phải ObjectId trả 404: 404 USER_NOT_FOUND
+PASS T19 - Trùng mã vai trò: 409 ROLE_CODE_EXISTS
+PASS T20 - Bảo vệ bộ quyền vai trò hệ thống: 409 SYSTEM_ROLE_PROTECTED
+PASS T21 - Không xóa vai trò đang dùng: 409 ROLE_IN_USE
+PASS T22 - Quyền không tồn tại: 400 PERMISSION_NOT_FOUND
+PASS T23 - Không tin header X-User-Role: 403 FORBIDDEN
+PASS T24 - JSON sai cú pháp: 400 MALFORMED_JSON
+PASS E01 - Ký tự regex được thoát an toàn: 200
+PASS E02 - Email đã xóa mềm vẫn duy nhất: 409 EMAIL_ALREADY_EXISTS
+PASS E03 - Không tự xóa tài khoản: 200
+PASS E04 - Không tự xóa tài khoản: 403 SELF_ACTION_FORBIDDEN
+PASS E05 - Không tự gỡ vai trò: 403 SELF_ACTION_FORBIDDEN
+PASS E06 - Khóa tài khoản tạm: 200
+PASS E07 - Tài khoản khóa không được đăng nhập: 403 ACCOUNT_LOCKED
+PASS E08 - Không đổi được code vai trò: 400 VALIDATION_ERROR
+PASS E09 - Lấy danh mục quyền: 200
+PASS E10 - Lấy quyền của vai trò: 200
+PASS E11 - Preflight cho phép origin local: 204
+PASS E12 - Origin khác không nhận quyền CORS: 200
+PASS E13 - Sửa tên vai trò và giữ nguyên mã: 200
+PASS E14 - Thay toàn bộ quyền của vai trò tùy chỉnh: 200
+PASS E15 - Chi tiết vai trò cập nhật: 200
+PASS E16 - Không xóa vai trò hệ thống: 409 SYSTEM_ROLE_PROTECTED
+PASS E17 - Endpoint không tồn tại có lỗi chuẩn: 404 ENDPOINT_NOT_FOUND
+PASS E18 - Query không được phép sắp xếp theo mật khẩu: 400 INVALID_QUERY_PARAMETER
+PASS Cleanup 01 - Xóa tài khoản tìm kiếm tạm: 204
+PASS Cleanup 02 - Xóa tài khoản thu hồi quyền tạm: 204
+PASS Cleanup 03 - Xóa vai trò tùy chỉnh của lần chạy này: 204
+
+Kết quả bắt buộc: 24/24. Request đạt: 61, lỗi: 0.

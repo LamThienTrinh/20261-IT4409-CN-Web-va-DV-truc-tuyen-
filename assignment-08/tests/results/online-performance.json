@@ -1,0 +1,235 @@
+{
+  "origin": "https://www.lamthientrinh256.id.vn",
+  "apiBaseUrl": "https://www.lamthientrinh256.id.vn/api/v1",
+  "startedAtUtc": "2026-12-06T08:55:47.138Z",
+  "method": "Microsoft Edge headless, browser fetch; duration includes full response body read; cache disabled through CDP",
+  "sizeDefinition": "responseBytes is decoded HTTP response body length in bytes; it excludes headers and is not compressed transfer size",
+  "coldStart": {
+    "measured": false,
+    "reason": "No controlled idle interval greater than 15 minutes was observed; all timings below are warm requests."
+  },
+  "observations": [
+    {
+      "label": "POST /auth/tokens",
+      "sample": 1,
+      "timestampUtc": "2026-12-06T08:56:01.966Z",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "status": 200,
+      "durationMs": 795.5,
+      "responseBytes": 228,
+      "contentLengthHeader": "228",
+      "contentEncoding": null
+    },
+    {
+      "label": "POST /auth/tokens",
+      "sample": 2,
+      "timestampUtc": "2026-12-06T08:56:02.761Z",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "status": 200,
+      "durationMs": 763.6,
+      "responseBytes": 228,
+      "contentLengthHeader": "228",
+      "contentEncoding": null
+    },
+    {
+      "label": "POST /auth/tokens",
+      "sample": 3,
+      "timestampUtc": "2026-12-06T08:56:03.525Z",
+      "method": "POST",
+      "path": "/auth/tokens",
+      "status": 200,
+      "durationMs": 758.9,
+      "responseBytes": 228,
+      "contentLengthHeader": "228",
+      "contentEncoding": null
+    },
+    {
+      "label": "GET /users?page=1&limit=10",
+      "sample": 1,
+      "timestampUtc": "2026-12-06T08:56:05.567Z",
+      "method": "GET",
+      "path": "/users?page=1&limit=10",
+      "status": 200,
+      "durationMs": 1176.5,
+      "responseBytes": 3500,
+      "contentLengthHeader": null,
+      "contentEncoding": "br",
+      "returnedItems": 10,
+      "totalItems": 16
+    },
+    {
+      "label": "GET /users?page=1&limit=10",
+      "sample": 2,
+      "timestampUtc": "2026-12-06T08:56:06.743Z",
+      "method": "GET",
+      "path": "/users?page=1&limit=10",
+      "status": 200,
+      "durationMs": 1115.9,
+      "responseBytes": 3500,
+      "contentLengthHeader": null,
+      "contentEncoding": "br",
+      "returnedItems": 10,
+      "totalItems": 16
+    },
+    {
+      "label": "GET /users?page=1&limit=10",
+      "sample": 3,
+      "timestampUtc": "2026-12-06T08:56:07.859Z",
+      "method": "GET",
+      "path": "/users?page=1&limit=10",
+      "status": 200,
+      "durationMs": 1062.8,
+      "responseBytes": 3500,
+      "contentLengthHeader": null,
+      "contentEncoding": "br",
+      "returnedItems": 10,
+      "totalItems": 16
+    },
+    {
+      "label": "GET /users?page=1&limit=100",
+      "sample": 1,
+      "timestampUtc": "2026-12-06T08:56:10.022Z",
+      "method": "GET",
+      "path": "/users?page=1&limit=100",
+      "status": 200,
+      "durationMs": 1070.5,
+      "responseBytes": 5521,
+      "contentLengthHeader": null,
+      "contentEncoding": "br",
+      "returnedItems": 16,
+      "totalItems": 16
+    },
+    {
+      "label": "GET /users?page=1&limit=100",
+      "sample": 2,
+      "timestampUtc": "2026-12-06T08:56:11.093Z",
+      "method": "GET",
+      "path": "/users?page=1&limit=100",
+      "status": 200,
+      "durationMs": 1055,
+      "responseBytes": 5521,
+      "contentLengthHeader": null,
+      "contentEncoding": "br",
+      "returnedItems": 16,
+      "totalItems": 16
+    },
+    {
+      "label": "GET /users?page=1&limit=100",
+      "sample": 3,
+      "timestampUtc": "2026-12-06T08:56:12.148Z",
+      "method": "GET",
+      "path": "/users?page=1&limit=100",
+      "status": 200,
+      "durationMs": 1064.3,
+      "responseBytes": 5521,
+      "contentLengthHeader": null,
+      "contentEncoding": "br",
+      "returnedItems": 16,
+      "totalItems": 16
+    }
+  ],
+  "summary": {
+    "POST /auth/tokens": {
+      "samples": 3,
+      "minMs": 758.9,
+      "medianMs": 763.6,
+      "maxMs": 795.5,
+      "meanMs": 772.67,
+      "responseBytes": [
+        228,
+        228,
+        228
+      ],
+      "firstTimestampUtc": "2026-12-06T08:56:01.966Z",
+      "lastTimestampUtc": "2026-12-06T08:56:03.525Z"
+    },
+    "GET /users?page=1&limit=10": {
+      "samples": 3,
+      "minMs": 1062.8,
+      "medianMs": 1115.9,
+      "maxMs": 1176.5,
+      "meanMs": 1118.4,
+      "responseBytes": [
+        3500,
+        3500,
+        3500
+      ],
+      "firstTimestampUtc": "2026-12-06T08:56:05.567Z",
+      "lastTimestampUtc": "2026-12-06T08:56:07.859Z"
+    },
+    "GET /users?page=1&limit=100": {
+      "samples": 3,
+      "minMs": 1055,
+      "medianMs": 1064.3,
+      "maxMs": 1070.5,
+      "meanMs": 1063.27,
+      "responseBytes": [
+        5521,
+        5521,
+        5521
+      ],
+      "firstTimestampUtc": "2026-12-06T08:56:10.022Z",
+      "lastTimestampUtc": "2026-12-06T08:56:12.148Z"
+    }
+  },
+  "browserScenario": {
+    "temporaryUser": {
+      "prefix": "perf-",
+      "id": "6b152314f9f4a5817706d1ea",
+      "createdStatus": 201
+    },
+    "browser": "Microsoft Edge, native installed browser, headless",
+    "userJourney": "Open production app, sign in, open Users, search temporary perf- identity, lock that identity",
+    "completedAtUtc": "2026-12-06T08:56:01.094Z",
+    "optionsObserved": 0,
+    "apiRequests": [
+      {
+        "method": "POST",
+        "path": "/api/v1/auth/tokens",
+        "timestampUtc": "2026-12-06T08:55:52.596Z"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/me",
+        "timestampUtc": "2026-12-06T08:55:53.433Z"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/users?sort=-createdAt&page=1&limit=5",
+        "timestampUtc": "2026-12-06T08:55:54.254Z"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/roles?page=1&limit=100&sort=name",
+        "timestampUtc": "2026-12-06T08:55:54.254Z"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/users?q=perf-mxblwkw2&sort=-createdAt&page=1&limit=5",
+        "timestampUtc": "2026-12-06T08:55:54.676Z"
+      },
+      {
+        "method": "PATCH",
+        "path": "/api/v1/users/6b152314f9f4a5817706d1ea",
+        "timestampUtc": "2026-12-06T08:55:57.180Z"
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/users?q=perf-mxblwkw2&sort=-createdAt&page=1&limit=5",
+        "timestampUtc": "2026-12-06T08:55:59.591Z"
+      }
+    ],
+    "explanation": "Frontend and API share the exact HTTPS origin; browser CORS preflight is not required for these same-origin requests.",
+    "pageErrors": [],
+    "lockVerifiedStatus": "locked"
+  },
+  "cleanup": {
+    "attempted": true,
+    "status": 204,
+    "softDeleted": true,
+    "completedAtUtc": "2026-12-06T08:56:17.082Z"
+  },
+  "finishedAtUtc": "2026-12-06T08:56:17.082Z"
+}

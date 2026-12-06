@@ -2,6 +2,8 @@
 
 Ứng dụng React CDN, Axios, Express và MongoDB/Mongoose theo đề Ex3 Fullstack RBAC, IT4409.
 
+Bản online: https://www.lamthientrinh256.id.vn/bai-tap/assignment-08/app/ . API cùng origin tại `/api/v1`, kết nối MongoDB Atlas; trạng thái kết nối tại `/health`.
+
 ## Chạy trên Windows
 
 Mở PowerShell tại thư mục gốc repository. Cần Node.js 22 trở lên và MongoDB local hoặc Atlas.

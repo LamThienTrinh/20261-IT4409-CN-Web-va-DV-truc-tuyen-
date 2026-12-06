@@ -27,4 +27,6 @@
 
 - API scenarios and Postman collection: `assignment-08/tests/`. Required T01–T24 and supporting checks use disposable test identities and clean up only those identities.
 - Run meaningful checks against the deployed API after publication. Keep local and online results distinct; do not write online claims from local measurements.
+- Assignment08 was verified online on 06/12/2026: T01–T24 passed, Node61/61 requests, Newman61/61 assertions, Edge desktop/mobile17/17 checks with no page errors. Sanitized evidence is in `assignment-08/tests/results/online-*.json`; rerun after functional code changes.
+- Vercel Production secrets are configured. The owner explicitly approved Atlas `0.0.0.0/0` for this deployment's dynamic IPs; do not ask again for the same access entry. Keep database authentication required.
 - Render and inspect every final DOCX page after report changes. Preserve the source template.

@@ -49,4 +49,10 @@ npx --yes newman run assignment-08/tests/IT4409-Assignment-08.postman_collection
 
 Lần kiểm tra ngày 05/12/2026 dùng API local `http://localhost:3002/api/v1` và database kiểm thử riêng. Node runner đạt 24/24 trường hợp bắt buộc, 61/61 request, không có lỗi. Chính collection Postman được chạy tiếp bằng Newman và đạt 61/61 assertions. Đây là kết quả local; cần chạy lại với `baseUrl` online sau khi triển khai.
 
-Các file chứng minh: `results/api-results.json`, `results/api-results.txt`, `results/newman-console.txt`, `results/newman-summary.json`.
+Các file chứng minh local: `results/api-results.json`, `results/api-results.txt`, `results/newman-console.txt`, `results/newman-summary.json`.
+
+Ngày 06/12/2026, đã chạy lại trên API production `https://www.lamthientrinh256.id.vn/api/v1`, kết nối MongoDB Atlas. Node runner đạt **24/24 tình huống bắt buộc, 61/61 request**. Cùng collection chạy bằng Newman đạt **61/61 assertions**, không có lỗi.
+
+Kết quả online tách riêng tại `results/online-results.json`, `results/online-results.txt`, `results/online-newman-results.json` và `results/online-newman-results.txt`; mỗi file ghi thời điểm và URL thật. Những tài khoản kiểm thử có tiền tố riêng đã được cleanup, không thay đổi quyền của tài khoản chấm bài.
+
+Giao diện production trên Edge đạt **17/17 kiểm tra**, không có lỗi JavaScript: CRUD, bốn vai trò, tự bảo vệ tài khoản, lỗi401/403/409, thu hồi quyền, gán vai trò thành công một phần và mobile390px. Kết quả sanitized: `results/online-ui-results.json`. Số đo thời gian warm API và kích thước body: `results/online-performance.json`; chưa có số đo cold start trong điều kiện nghỉ hơn15 phút.

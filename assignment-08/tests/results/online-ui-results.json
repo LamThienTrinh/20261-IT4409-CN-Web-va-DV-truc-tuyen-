@@ -1,0 +1,88 @@
+{
+  "observedAt": "2026-12-06T08:57:49.746Z",
+  "frontend": "https://www.lamthientrinh256.id.vn/bai-tap/assignment-08/app/",
+  "testApi": "https://www.lamthientrinh256.id.vn/api/v1",
+  "passed": 17,
+  "failed": 0,
+  "pageErrors": [],
+  "results": [
+    {
+      "name": "Sai mật khẩu hiển thị lỗi server 401",
+      "passed": true
+    },
+    {
+      "name": "Super-admin có đủ tab và thao tác",
+      "passed": true
+    },
+    {
+      "name": "Phân trang STT và kích thước trang",
+      "passed": true
+    },
+    {
+      "name": "Validation form hiển thị lỗi dưới từng trường",
+      "passed": true
+    },
+    {
+      "name": "Trùng email 409 hiển thị dưới ô Email",
+      "passed": true
+    },
+    {
+      "name": "CRUD người dùng qua UI và PATCH chỉ trường đổi",
+      "passed": true
+    },
+    {
+      "name": "CRUD vai trò và bộ quyền nhóm theo resource",
+      "passed": true
+    },
+    {
+      "name": "Vai trò hệ thống không có nút xóa và checkbox quyền bị khóa",
+      "passed": true
+    },
+    {
+      "name": "User-manager không thấy nút Xóa, có nút Vai trò",
+      "passed": true
+    },
+    {
+      "name": "Promise.allSettled giữ gán thành công và báo lỗi riêng cho vai trò thất bại",
+      "passed": true
+    },
+    {
+      "name": "Auditor chỉ xem, không có thao tác thay đổi",
+      "passed": true
+    },
+    {
+      "name": "Member chỉ thấy hồ sơ và không có quyền quản trị",
+      "passed": true
+    },
+    {
+      "name": "Member gọi POST trực tiếp vẫn bị403",
+      "passed": true,
+      "evidence": {
+        "status": 403,
+        "code": "FORBIDDEN"
+      }
+    },
+    {
+      "name": "Xóa token rồi thao tác thì401 và quay lại đăng nhập",
+      "passed": true
+    },
+    {
+      "name": "Gỡ vai trò: request kế tiếp403 và giao diện đồng bộ còn hồ sơ",
+      "passed": true
+    },
+    {
+      "name": "Mobile390: chỉ bảng cuộn ngang, trang không tràn",
+      "passed": true,
+      "evidence": {
+        "viewport": 390,
+        "page": 390,
+        "tableViewport": 360,
+        "tableContent": 893
+      }
+    },
+    {
+      "name": "Atlas thật: chủ tài khoản đăng nhập và GET /me đúng",
+      "passed": true
+    }
+  ]
+}
