@@ -38,4 +38,4 @@ API gốc: `/api/v1`. Chỉ đổi `RBAC_CONFIG.apiBaseUrl` để frontend dùng
 - `tests/`: collection và runner.
 - `setup.ps1`, `start.ps1`: lệnh chạy trên Windows.
 
-Báo cáo Word có khung ảnh S00–S19 và hướng dẫn chụp. Những mục trải nghiệm cá nhân, lịch sử thực hiện, tự đánh giá và khai báo AI do sinh viên tự điền.
+Báo cáo Word có khung ảnh S00–S19 và hướng dẫn chụp. Những mục trải nghiệm cá nhân, thời gian thực hiện và tự đánh giá do sinh viên tự điền. Phần khai báo AI nêu vai trò PM, thiết kế cấu trúc và API của sinh viên; Codex hỗ trợ triển khai, sửa lỗi, kiểm thử và soạn báo cáo.

@@ -20,7 +20,8 @@
 - Online backend should use Vercel Functions with MongoDB connections cached between requests. Keep secrets in Vercel environment variables.
 - Seed includes real owner plus clearly marked synthetic `example.test` accounts. Actual group/classmate data still needs confirmation before final submission.
 - Reports are DOCX based on `ass8/Ex3-RBAC-MaSV-HoTenSV.docx`. Final local deliverables are in `ass8/submission/`; public download copies are in the assignment's `files/` directory.
-- User will capture all images: keep S00–S19 placeholders with concrete capture/insertion instructions. Leave the personal reflection, AI disclosure, self-assessment and signature fields for the user.
+- User will capture all images: keep S00–S19 placeholders with concrete capture/insertion instructions. Leave personal reflection, self-assessment and signature fields for the user.
+- Report attribution confirmed by the user: the user is PM and responsible for system structure and API/endpoint design under the assignment specification; Codex supports implementation as a developer. Explicitly disclose AI coding, debugging, automated testing and report drafting; distinguish AI implementation proposals from the user's design responsibilities. The user requested this role description in the report, superseding the earlier request to leave all AI disclosure blank.
 - Combined private submission/deployment guide: `docs/HUONG-DAN-NOP-ASSIGNMENT-08.md`. Keep `docs/`, `ass8/`, env files and dependencies out of Git.
 
 ## Verification
