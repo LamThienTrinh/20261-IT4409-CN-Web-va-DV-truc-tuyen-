@@ -18,11 +18,13 @@
 - Backend: `assignment-08/backend/`, Express/Mongoose, API `/api/v1`.
 - Database: MongoDB Atlas, database `it4409_rbac`. Private URI in root `atlas-credentials.env`; local app config in `assignment-08/backend/.env`. Never commit or print their secrets.
 - Online backend should use Vercel Functions with MongoDB connections cached between requests. Keep secrets in Vercel environment variables.
-- Seed includes real owner plus clearly marked synthetic `example.test` accounts. Actual group/classmate data still needs confirmation before final submission.
+- Group 14 was confirmed and four real group accounts were added online on 07/12/2026: user-manager, auditor, member, member. Full roster and private credentials remain in ignored docs; 17 non-deleted users now exist. Preserve the teacher demo accounts and their passwords.
 - Reports are DOCX based on `ass8/Ex3-RBAC-MaSV-HoTenSV.docx`. Final local deliverables are in `ass8/submission/`; public download copies are in the assignment's `files/` directory.
-- User will capture all images: keep S00–S19 placeholders with concrete capture/insertion instructions. Leave personal reflection, self-assessment and signature fields for the user.
+- User will capture all images: keep S00–S19 placeholders with concrete capture/insertion instructions. User subsequently requested filled analysis, lessons and a 9/10 self-assessment; these are filled using project evidence. Journal hours are explicitly estimates. Signature and unconfirmed class/instructor/submission-date fields remain for the user.
+- The private final report ends in `_BanNop.docx` and contains the four teacher demo passwords. Never commit or publish it. The `_CongKhai.docx` version hides passwords and group IDs/emails and supplies the public canonical download. Preserve the original template and older user-open documents.
 - Role attribution confirmed by the user: the user is PM and responsible for system structure and API/endpoint design under the assignment specification; Codex supports implementation as a developer. Disclose AI coding, debugging and automated testing; distinguish AI implementation proposals from the user's design responsibilities. The user requested this role description, superseding the earlier request to leave all AI disclosure blank. Later clarification: omit assignment of report-writing authorship; do not claim sole human authorship.
 - Combined private submission/deployment guide: `docs/HUONG-DAN-NOP-ASSIGNMENT-08.md`. Keep `docs/`, `ass8/`, env files and dependencies out of Git.
+- Use “Em” for report first-person prose; retain literal product labels. Attribute Atlas–Vercel configuration and secret management responsibilities to the user; Codex supports adapter/integration code and automated verification. Do not assign report-writing authorship.
 
 ## Verification
 

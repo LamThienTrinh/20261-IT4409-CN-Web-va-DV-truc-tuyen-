@@ -1,0 +1,56 @@
+{
+  "observedAt": "2026-12-07T03:50:26.413Z",
+  "checks": [
+    {
+      "name": "Teacher admin login",
+      "status": 200
+    },
+    {
+      "name": "Teacher manager login",
+      "status": 200
+    },
+    {
+      "name": "Teacher auditor login",
+      "status": 200
+    },
+    {
+      "name": "Teacher member login",
+      "status": 200
+    },
+    {
+      "name": "Regex escape removed in isolated in-memory route",
+      "status": 500,
+      "code": "INTERNAL_ERROR",
+      "items": null
+    },
+    {
+      "name": "Original source restored",
+      "status": 200,
+      "code": null,
+      "items": 0
+    }
+  ],
+  "allowedOrigins": [
+    "https://www.lamthientrinh256.id.vn",
+    "https://lamthientrinh256.id.vn",
+    "https://20261-it-4409-cn-web-va-dv-truc-tuy.vercel.app"
+  ],
+  "preflight": {
+    "origin": "https://20261-it-4409-cn-web-va-dv-truc-tuy.vercel.app",
+    "status": 204,
+    "headers": {
+      "access-control-allow-headers": "Authorization,Content-Type",
+      "access-control-allow-methods": "GET,POST,PUT,PATCH,DELETE,OPTIONS",
+      "access-control-allow-origin": "https://20261-it-4409-cn-web-va-dv-truc-tuy.vercel.app",
+      "access-control-expose-headers": "Location",
+      "vary": "Origin"
+    }
+  },
+  "unlistedOrigin": {
+    "origin": "https://example.com",
+    "status": 401,
+    "allowOrigin": null
+  },
+  "sourceFilesUnchanged": true,
+  "probeDatabaseRemoved": true
+}

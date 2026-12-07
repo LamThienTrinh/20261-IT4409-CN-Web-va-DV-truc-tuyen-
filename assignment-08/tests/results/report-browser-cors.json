@@ -1,0 +1,13 @@
+{
+  "observedAt": "2026-12-07T03:51:33.324Z",
+  "origin": "https://example.com",
+  "outcome": {
+    "readable": false,
+    "error": "TypeError",
+    "message": "Failed to fetch"
+  },
+  "messages": [
+    "Access to fetch at 'https://www.lamthientrinh256.id.vn/api/v1/users' from origin 'https://example.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+    "Failed to load resource: net::ERR_FAILED"
+  ]
+}
